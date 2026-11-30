@@ -14,7 +14,7 @@ BRANCH = "main"
 ARGS = ["--epochs", "3", "--lr", "2e-5", "--batch", "64", "--workers", "4"]
 
 pip = [sys.executable, "-m", "pip", "install", "-q"]
-subprocess.run([*pip, f"baari[pipeline] @ git+https://github.com/samadpls/baari@{BRANCH}"], check=True)
+subprocess.run([*pip, f"baari[pipeline] @ git+https://github.com/samadpls/baari-urdu-turn-detector@{BRANCH}"], check=True)
 
 from huggingface_hub import snapshot_download  # installed by the line above
 

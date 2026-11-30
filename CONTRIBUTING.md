@@ -5,8 +5,8 @@ Thanks for helping. baari is a small project, so the process is light.
 ## Where help is welcome
 
 - **Data augmentation for training.** See the issues labelled
-  [good first issue](https://github.com/samadpls/baari/labels/good%20first%20issue) and
-  [help wanted](https://github.com/samadpls/baari/labels/help%20wanted).
+  [good first issue](https://github.com/samadpls/baari-urdu-turn-detector/labels/good%20first%20issue) and
+  [help wanted](https://github.com/samadpls/baari-urdu-turn-detector/labels/help%20wanted).
 - **Bug reports and fixes.** Open an issue first if the fix is large, so we can agree on the approach.
 - **Ideas.** If you know Urdu speech, voice agents or turn-taking, ideas for better data or labels are
   very welcome.
@@ -16,7 +16,7 @@ Thanks for helping. baari is a small project, so the process is light.
 You need [uv](https://docs.astral.sh/uv/). It installs Python 3.12 and every dependency into `.venv`.
 
 ```bash
-git clone https://github.com/samadpls/baari
+git clone https://github.com/samadpls/baari-urdu-turn-detector
 cd baari
 uv sync --extra pipeline
 uv run pytest

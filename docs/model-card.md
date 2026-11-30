@@ -20,11 +20,11 @@ tags:
 ---
 
 <p align="center">
-  <img alt="baari" src="https://raw.githubusercontent.com/samadpls/baari/main/assets/hero.png" width="100%">
+  <img alt="baari" src="https://raw.githubusercontent.com/samadpls/baari-urdu-turn-detector/main/assets/hero.png" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/samadpls/baari"><img alt="Code on GitHub" src="https://img.shields.io/badge/code-samadpls%2Fbaari-0E6B4F?logo=github"></a>
+  <a href="https://github.com/samadpls/baari-urdu-turn-detector"><img alt="Code on GitHub" src="https://img.shields.io/badge/code-samadpls%2Fbaari--urdu--turn--detector-0E6B4F?logo=github"></a>
   <a href="https://pypi.org/project/baari/"><img alt="PyPI" src="https://img.shields.io/pypi/v/baari?color=0E6B4F&label=pypi"></a>
   <a href="https://samadpls.com"><img alt="by samadpls.com" src="https://img.shields.io/badge/by-samadpls.com-0E6B4F"></a>
   <img alt="License: BSD-2-Clause" src="https://img.shields.io/badge/license-BSD--2--Clause-F2B544">
@@ -126,7 +126,7 @@ phone audio first, for example with `soxr.resample(audio, 8000, 16000)`.
   Indian languages, so the model keeps what it already knew. 17,417 of the 97,107 training clips are "unfinished".
 - **Labels:** an LLM agent read each call's transcript in order and marked whether the speaker had
   finished at the end of each segment, using
-  [this prompt](https://github.com/samadpls/baari/blob/main/prompts/label.md).
+  [this prompt](https://github.com/samadpls/baari-urdu-turn-detector/blob/main/prompts/label.md).
 - **Clips:** the last 8 seconds of audio ending at the segment, with the speaker's earlier segments as
   context. This is Indic Smart Turn's recipe.
 - **Training:** 3 epochs, AdamW, learning rate 2e-5 with warm-up and linear decay, batch 64, fp16, on
@@ -159,6 +159,6 @@ The model is BSD-2-Clause, like the models it builds on:
 [Whisper](https://huggingface.co/openai/whisper-tiny) by OpenAI (Apache-2.0). It was trained on
 [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) by AI4Bharat and
 [Indic Smart Turn's data](https://huggingface.co/datasets/adimyth/indic-smart-turn-data), both CC BY 4.0.
-The code to rebuild the data and the model is at [github.com/samadpls/baari](https://github.com/samadpls/baari).
+The code to rebuild the data and the model is at [github.com/samadpls/baari-urdu-turn-detector](https://github.com/samadpls/baari-urdu-turn-detector).
 
 Made by [Abdul Samad](https://samadpls.com) (abdulsamadsid1@gmail.com).
