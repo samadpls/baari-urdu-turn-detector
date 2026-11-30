@@ -13,8 +13,8 @@ from baari.features import compute_whisper_log_mel_features
 SAMPLE_RATE = 16000
 # Each release pins one model commit, so a cached file always matches the code that reads it and an
 # updated model reaches people through a new release, never by changing under an old one.
-MODEL_REVISION = "81a0b995fdb599aa75117a8727a97b6ac4b72c9d"  # samadpls/baari, first release
-MODEL_URL = "https://huggingface.co/samadpls/baari/resolve/{revision}/{file}"
+MODEL_REVISION = "81a0b995fdb599aa75117a8727a97b6ac4b72c9d"  # samadpls/baari-urdu-turn-detector, first release
+MODEL_URL = "https://huggingface.co/samadpls/baari-urdu-turn-detector/resolve/{revision}/{file}"
 # int8 is about 2.5x faster; fp32 scores the same on every CPU, while int8 varies by about 2 points
 # between Arm and x86.
 MODEL_FILES = {"int8": "baari-int8.onnx", "fp32": "baari-fp32.onnx"}

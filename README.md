@@ -1,11 +1,11 @@
 <p align="center">
-  <img alt="baari: knows when an Urdu speaker has finished talking" src="https://raw.githubusercontent.com/samadpls/baari/main/assets/hero.svg" width="100%">
+  <img alt="baari: knows when an Urdu speaker has finished talking" src="https://raw.githubusercontent.com/samadpls/baari-urdu-turn-detector/main/assets/hero.svg" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://huggingface.co/samadpls/baari"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/model-samadpls%2Fbaari-FFD21E?logo=huggingface&logoColor=000"></a>
+  <a href="https://huggingface.co/samadpls/baari-urdu-turn-detector"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/model-samadpls%2Fbaari--urdu--turn--detector-FFD21E?logo=huggingface&logoColor=000"></a>
   <a href="https://samadpls.com"><img alt="by samadpls.com" src="https://img.shields.io/badge/by-samadpls.com-0E6B4F"></a>
-  <a href="https://github.com/samadpls/baari/blob/main/LICENSE"><img alt="Code license: BSD-2-Clause" src="https://img.shields.io/badge/code-BSD--2--Clause-0E6B4F"></a>
+  <a href="https://github.com/samadpls/baari-urdu-turn-detector/blob/main/LICENSE"><img alt="Code license: BSD-2-Clause" src="https://img.shields.io/badge/code-BSD--2--Clause-0E6B4F"></a>
   <a href="https://huggingface.co/datasets/ai4bharat/IndicVoices"><img alt="Data: IndicVoices, CC BY 4.0" src="https://img.shields.io/badge/data-IndicVoices%20(CC%20BY%204.0)-F2B544?logo=huggingface&logoColor=000"></a>
   <a href="https://pypi.org/project/baari/"><img alt="PyPI" src="https://img.shields.io/pypi/v/baari?color=0E6B4F&label=pypi"></a>
   <a href="https://pepy.tech/projects/baari"><img alt="Downloads" src="https://img.shields.io/pepy/dt/baari?label=downloads&color=0E6B4F"></a>
@@ -24,7 +24,7 @@ speakers off mid-sentence, or wait after they have finished. baari is a small au
 get this right. It follows the [Smart Turn](https://github.com/pipecat-ai/smart-turn) recipe and takes
 the same input and output, so it can stand in for Smart Turn.
 
-**Status:** the first model is out, on [Hugging Face](https://huggingface.co/samadpls/baari) and as the
+**Status:** the first model is out, on [Hugging Face](https://huggingface.co/samadpls/baari-urdu-turn-detector) and as the
 `baari` package on PyPI. On the Urdu test set below, it beats every existing turn detector.
 
 ## 🎧 Results on Urdu
@@ -59,7 +59,7 @@ prepared flip about 1 answer in 100. fp32 results stay the same.
   [IndicVoices](https://huggingface.co/datasets/ai4bharat/IndicVoices) Urdu (CC BY 4.0): 1,654 segments,
   81 calls, 80 speakers, 1.7 hours. Each segment ends at a pause.
 - **Labels:** two LLM agents each read every call's transcript in order and marked whether the speaker
-  had finished at the end of each segment ([prompt](https://github.com/samadpls/baari/blob/main/prompts/label.md)). They agreed on 96.0%. Agreed
+  had finished at the end of each segment ([prompt](https://github.com/samadpls/baari-urdu-turn-detector/blob/main/prompts/label.md)). They agreed on 96.0%. Agreed
   segments form the test set; the 66 others are kept apart as `test_ambiguous`.
 - **Clips:** the last 8 s of 16 kHz audio ending at the segment, with the speaker's preceding segments
   as context, the same recipe as [Indic Smart Turn](https://github.com/adimyth/indic-smart-turn).
@@ -130,7 +130,7 @@ uv run baari train                  # fine-tune Indic Smart Turn tiny, export fp
 ```
 
 Training starts from Indic Smart Turn tiny. That model ships only as ONNX, so `baari train` first
-reads its weights back into PyTorch. The [kaggle](https://github.com/samadpls/baari/tree/main/kaggle) folder runs the clip build and the
+reads its weights back into PyTorch. The [kaggle](https://github.com/samadpls/baari-urdu-turn-detector/tree/main/kaggle) folder runs the clip build and the
 training on Kaggle.
 
 </details>
@@ -138,6 +138,6 @@ training on Kaggle.
 ---
 
 <p align="center">
-  <a href="https://github.com/samadpls/baari/blob/main/docs/CREDITS.md">Credits</a> · <a href="https://github.com/samadpls/baari/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/samadpls/baari/blob/main/LICENSE">BSD-2-Clause license</a><br>
+  <a href="https://github.com/samadpls/baari-urdu-turn-detector/blob/main/docs/CREDITS.md">Credits</a> · <a href="https://github.com/samadpls/baari-urdu-turn-detector/blob/main/CONTRIBUTING.md">Contributing</a> · <a href="https://github.com/samadpls/baari-urdu-turn-detector/blob/main/LICENSE">BSD-2-Clause license</a><br>
   Made by <a href="https://samadpls.com">Abdul Samad</a> (abdulsamadsid1@gmail.com)
 </p>
